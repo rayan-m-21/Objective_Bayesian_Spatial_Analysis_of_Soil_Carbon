@@ -1,0 +1,18 @@
+# R session files
+.Rhistory
+.Rproj.user/
+Rplots.pdf
+*.Rproj
+
+# Large binary elevation data
+elevation_data/
+USGS_*.tif
+
+# Reproducible computed outputs (large)
+posteriors.RData
+nearest_predictive_surface.RData
+predictive_surface.RData
+results/cv_results/cv_fold_*.RData
+
+# Logs
+*.log
